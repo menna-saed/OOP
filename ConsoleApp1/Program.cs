@@ -1,6 +1,4 @@
-﻿
-
-namespace Ass4
+﻿namespace Ass4
 {
     internal class Program
     {
@@ -228,11 +226,6 @@ namespace Ass4
             Console.WriteLine("gradeB " + gradeB);
             Console.WriteLine("gradeC " + gradeC);
             Console.WriteLine("gradeD " + gradeD);
-
-            Console.WriteLine('H');
-            
         }
-       
-            
     }
 }
